@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Studio Familiare</string>
+    <string name="no_results">Nessun risultato per questa ricerca.</string>
+    <string name="no_favorites">Qui trovi i materiali che segni come preferiti.</string>
+    <string name="no_materials">I tuoi materiali compariranno qui.\n\nUsa Condividi → Studio Familiare\noppure tocca + per aggiungerli.</string>
+    <string name="empty_draft">Inserisci un testo o un link da salvare.</string>
+    <string name="saving">Salvataggio…</string>
+    <string name="save">Salva nella lista</string>
+    <string name="save_error">Salvataggio non riuscito. Verifica che il materiale sia accessibile e che ci sia spazio sul telefono.</string>
+    <string name="entry_details">%1$s  ·  %2$s</string>
+    <string name="entry_details_starred">%1$s  ·  %2$s  ·  ★</string>
+</resources>
